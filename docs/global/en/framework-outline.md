@@ -34,6 +34,8 @@
 19. Local implementation cases and limitations
 20. Open questions and future research
 
-## Editorial rule
+## Editorial and publication rule
 
 The Global Core states cross-jurisdictional concepts only where the evidence supports them. Jurisdiction-specific legal propositions must be linked to a named jurisdiction profile, cite primary sources, and state the relevant date. A concept's use in one market does not establish legal permission in another.
+
+The outline is a research agenda, not a commitment to publish by a fixed date. A Global Core white paper should be approved only when definitions are sufficiently stable, material claims are traceable, practical and comparative evidence has been assessed, relevant legal boundaries have been reviewed, and limitations and counterevidence are disclosed. Until then, publish appropriately labeled research notes, working papers, or practice reports.
