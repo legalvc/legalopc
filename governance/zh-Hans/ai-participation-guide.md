@@ -74,7 +74,7 @@ AI 使用说明：章节初稿由 AI 起草（示例工具：WorkBuddy），人�
 | 文件 | 管什么 |
 |---|---|
 | `governance/zh-Hans/writing-guide.md` | 怎么写：口径、红线、术语 |
-| `governance/charter.md` | 怎么治理：版本阶梯、认证、责任矩阵 |
+| `governance/zh-Hans/charter.md` | 怎么治理：版本阶梯、认证、责任矩阵 |
 | `CONTRIBUTING.zh-Hans.md` | 怎么交：认领、分支、PR、署名 |
 | **本指南** | 用什么工具写、如何披露、责任如何归属 |
 
