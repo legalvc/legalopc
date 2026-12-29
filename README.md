@@ -1,108 +1,60 @@
-# LegalOPC 白皮书起草小组
+# LegalOPC White Paper
 
-## 发起机构、角色与治理现状（Governance Notice）
+**Default publication language: English.** The Global Core is being organized around an English-first model. A complete canonical English white paper has not yet been published; current English materials are a drafting framework, not a finished edition.
 
-本仓库是 **LegalOPC 白皮书**的协作与发布地。本节说明项目发起关系、LegalVC 的实际角色，以及当前治理安排与长期治理方向。这里区分已经发生的工作安排和仍待建立的公共治理机制。
+LegalOPC is an open research and collaboration initiative examining human-led, AI-enabled legal work, professional responsibility, organizational design, and legal service delivery. LegalOPC is not, by itself, a statutory company form, professional licence, law firm, or authorization to provide regulated legal services.
 
-### LegalVC 的角色
+## Strategic development
 
-**LegalVC 是 LegalOPC 的发起机构、核心贡献机构和早期实践者。**
+LegalOPC emerged from research and practice in Mainland China, developed its international operating platform in Hong Kong, and will progressively build regional research and practice frameworks in the United States and other jurisdictions.
 
-- **发起机构**：发起并推动 LegalOPC 的概念研究、白皮书编写与开放协作机制建设。
-- **核心贡献机构**：承担研究组织、内容编撰、编辑统筹、协作推进和对外传播等关键工作，并与其他参与者共同推进定义、能力标准与实践框架的研究。
-- **早期实践者**：通过 LegalVC 自身业务及 LegalVC-OPC 的组织实践，探索相关理念在专业服务、组织运行和商业模式中的应用。LegalVC-OPC 是 LegalVC 自身的实践与实验，不等同于 LegalOPC，也不代表 LegalOPC 的唯一实现方式。
+The project has three layers:
+1. **Global Core** — shared concepts, organizational principles, capability frameworks, responsibility models, and research questions.
+2. **Jurisdiction Frameworks** — legal and regulatory analysis for Hong Kong, Mainland China, the United States, and future jurisdictions.
+3. **Local Practices** — experiments, operating models, and cases assessed against local law and market conditions.
 
-### 当前编辑安排与治理边界
+No jurisdiction's legal rules or operating model automatically becomes a global standard.
 
-现阶段，LegalVC 负责本白皮书的主编组织、编辑统筹、内容终审和当前版本的发布协调。这是白皮书起草阶段的**项目编辑安排**，不应被解释为 LegalVC 对 LegalOPC 的永久独占治理权，也不意味着 LegalVC 单方面制定的内容自动成为行业标准。
+## Regional institutional identities
 
-LegalOPC 定位为面向行业的开放研究与协作项目。其公共定义、标准及长期治理机制，应在真实参与者、成员资格、授权范围、决策程序和争议处理机制明确后，通过开放协作逐步形成。在上述机制正式建立并公开之前，不将“LegalOPC 开放协调层”表述为已经具备独立成员体系和完整授权的正式治理主体；相关治理机制状态应标注为**建设中**。
+- **法务VC (Mainland China)** represents the Mainland China research, industry exploration, and early-practice background associated with the formation of LegalOPC.
+- **LegalVC (Hong Kong)** is a distinct Hong Kong regional brand and operating platform supporting Hong Kong operations, international publication, and cross-jurisdictional collaboration.
 
-### 角色分工
+法务VC and LegalVC are distinct regional identities and operating arrangements, not Chinese and English names for one organization. Their legal-entity, ownership, intellectual-property, affiliation, and authorization relationships must be determined by applicable registrations and written agreements; this repository does not infer those relationships from the brands alone.
 
-| 角色 | 主体 | 说明 |
-|------|------|------|
-| **发起机构 / 核心贡献机构** | LegalVC | 发起项目并承担研究组织、白皮书编撰、编辑统筹、协作推进与传播等关键工作 |
-| **当前主编 / 编辑统筹** | LegalVC（由其承担或指定主编） | 对当前白皮书起草版本进行内容统筹、终审及发布协调；权限范围限于本白皮书项目的当前编辑流程 |
-| **早期实践者** | LegalVC / LegalVC-OPC | 通过自身业务与组织实践形成案例和经验；实践案例不自动构成行业标准 |
-| **GitHub 仓库托管** | legalVC GitHub 组织 | 提供当前仓库的技术托管与维护；仓库托管关系本身不等同于 LegalOPC 的公共治理授权 |
+LegalOPC is an open research and collaboration initiative. Contribution by either regional organization does not, by itself, confer exclusive ownership of the initiative or exclusive authority to set future public standards.
 
-### 公共属性与名称边界
+## Repository map
 
-- **LegalVC 发起并推动 LegalOPC，但 LegalOPC 不等同于 LegalVC。**
-- LegalVC 的早期实践是 LegalOPC 可研究、可讨论的实践案例之一，不是行业唯一范式，也不因发起身份自动取得行业标准制定权。
-- 本仓库内容按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权；内容使用、署名和再分发遵循该许可条款及适用法律。
-- 对外材料应区分：LegalOPC 的公共研究与协作项目、LegalVC 自身的 LegalVC-OPC 实践，以及具体产品或商业服务。
+| Area | Purpose |
+|---|---|
+| `docs/global/en/` | English-first Global Core drafting framework |
+| `docs/zh-Hans/working-draft/` | Existing Simplified Chinese working draft, retained as source material pending scope review |
+| `docs/global/zh-Hant-HK/` | Hong Kong Traditional Chinese localization status |
+| `jurisdictions/` | Separate jurisdiction profiles and legal frameworks |
+| `governance/` | Language, jurisdiction, editorial, and contribution governance |
+| `community/zh-Hans/` | Existing Chinese-language community materials |
 
-### 迁移注记
+## Publication status
 
-本仓库当前托管于 `github.com/legalvc/legalopc-whitepaper`，由 LegalVC GitHub 组织提供技术托管。未来如建立独立的 LegalOPC 组织，并就公共治理授权、仓库维护责任和迁移程序形成明确安排，可将白皮书主仓库迁移至相应组织名下。**仓库迁移本身不自动产生治理独立性，也不自动决定定义权、标准权或知识产权归属**；这些事项须由明确的治理规则和适用许可分别处理。
+- **English Global Core:** framework in preparation; no completed canonical white paper yet.
+- **Simplified Chinese:** existing v0.2.3 draft retained as a working draft. It contains material requiring separation between global concepts and Mainland China-specific legal analysis.
+- **Traditional Chinese (Hong Kong):** not yet translated or locally reviewed.
+- **Jurisdiction profiles:** initial structure only; each profile must be researched and reviewed before being treated as authoritative.
 
-> *本声明用于说明项目角色和仓库治理现状；白皮书正文仍须遵循其独立的研究与证据纪律。*
----
+Start here:
+- [Global Core drafting status](docs/global/en/README.md)
+- [Global Core outline](docs/global/en/framework-outline.md)
+- [Jurisdiction index](jurisdictions/README.md)
+- [Language policy](governance/language-policy.md)
+- [Jurisdiction policy](governance/jurisdiction-policy.md)
+- [Contribution guide](CONTRIBUTING.md)
+- [简体中文入口](README.zh-Hans.md)
 
-> LegalOPC（Legal One Person Company）中文称**「法律超级个体」（法务一人公司）**——一个人 + 法律专业能力 + AI 智能体，构成一个完整、可担责的法律交付单元。**AI 做执行，法律人担责。**
+## Governance status
 
-本仓库是 LegalOPC 白皮书的**开放共建仓库**：白皮书正文、一页纸、起草小组治理文件与公开物料，全部在此沉淀、迭代与讨论。
+Current repository and editorial arrangements are working arrangements for the white-paper project. Long-term public governance, standards authority, membership, decision rights, and dispute procedures must be defined through an open and documented process. A repository namespace or regional operator does not, by itself, establish such authority.
 
-> 📖 在线浏览入口：[仓库导航页](https://legalvc.github.io/legalopc-whitepaper/)（GitHub Pages 开启后生效）
+## License
 
----
-
-## 状态
-
-| 版本 | 状态 | 说明 |
-|---|---|---|
-| v0.1 概念版 | ✅ 已完成 | 线上概念版 |
-| v0.2 起草稿 | 🔨 进行中 | 本仓库 `docs/white-paper.html`：当前起草版本，欢迎共建 |
-| v1.0 正式版 | ⏳ 目标 | 正文扩写完成并定稿后方可称为 v1.0 |
-
-> ⚠️ 命名纪律：仅加序 / 净化术语 / 排版调整只能记为 v0.x，不得称 v1.0。
-
----
-
-## 仓库结构
-
-```
-legalopc-whitepaper
-├── README.md                          ← 仓库门面（本文件）
-├── LICENSE                            ← CC BY 4.0
-├── CONTRIBUTING.md                    ← 贡献指南：如何参与共建
-├── docs/
-│   ├── white-paper.html              ← 白皮书起草稿（当前正文基底）
-│   └── one-pager.html                 ← 一页纸介绍（零内部叙事，对外可用）
-├── governance/
-│   ├── charter.md                     ← 起草小组工作章程（治理方式）
-│   ├── writing-guide.md               ← 写作指南（红线 / 术语 / 分章要求）
-│   └── ai-participation-guide.md      ← AI 参与起草指南（碳基担责 / 披露 / 核验）
-└── community/
-    ├── co-build-handbook.html         ← 共建发起手册（0–30 天第一步动作与话术）
-    ├── invitation.html                ← 定向邀请函（模板）
-    ├── recruitment.html               ← 招募公众号文章
-    ├── announcement-drafting-group.html ← 起草小组公众号文章
-    └── editor-note.html               ← 法务VC 主编说明（发起方视角）
-```
-
----
-
-## 核心主张（一句话）
-
-LLM 把法律执行成本压到趋近于零，稀缺的不再是"能不能做完"，而是"谁来对结果负责"。LegalOPC 把**责任不可委托**做成可操作的职业与组织形态：
-
-- **生产层**（合同起草 / 检索 / 文书）→ AI 自动覆盖
-- **控制层**（风险判断 / 审批 / 质量把关）→ 人带 AI 下场
-- **责任层**（签字 / 执业背书 / 合法性来源）→ 不可自动化、不可外包，**人担责**
-
----
-
-## 如何参与
-
-1. 阅读 `CONTRIBUTING.md` 了解共建方式与写作红线；使用 AI 辅助起草者，另见 `governance/ai-participation-guide.md`。
-2. 对白皮书正文的反馈：提交 Issue（标 `[白皮书]`）。
-3. 想成为章节主笔 / 评审 / 数据顾问：按 `community/invitation.html` 联系方式与主编沟通。
-
----
-
-## 许可
-
-本仓库内容以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权（署名即可使用）。
+Repository materials are published under [CC BY 4.0](LICENSE), unless a file states otherwise. Reuse requires attribution under the license terms.
