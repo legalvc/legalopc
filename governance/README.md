@@ -1,9 +1,13 @@
-# Governance Documents
+# Project Governance
 
-This directory contains the working governance framework for the LegalOPC white-paper project.
+This directory contains working policies for the LegalOPC Research & Practice Initiative during its current incubation phase.
 
-- [Language Policy](language-policy.md) — English default, Chinese localization, and canonical-text rules.
+- [Project Charter](project-charter.md) — mission, workstreams, incubation status, roles, and publication readiness.
+- [Research Policy](research-policy.md) — research design, inference, and integrity.
+- [Practice Policy](practice-policy.md) — experiments, operating records, safeguards, and negative findings.
+- [Evidence Policy](evidence-policy.md) — source assessment, traceability, and causal claims.
+- [Language Policy](language-policy.md) — English default and Chinese localization.
 - [Jurisdiction Policy](jurisdiction-policy.md) — Global Core, jurisdiction profiles, and local practices.
-- [Simplified Chinese working governance documents](zh-Hans/) — existing charter, writing guide, and AI participation guide.
+- [简体中文项目章程](project-charter.zh-Hans.md)
 
-The current editorial process is a project-level working arrangement. It should not be confused with a fully established long-term public governance body or a completed standards authority.
+These documents describe current working arrangements. They do not claim that a complete long-term public governance body or standards authority has already been established.
