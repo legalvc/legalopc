@@ -3,59 +3,63 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
 <title>LegalOPC｜组织创新研究与实践</title>
-<meta name="description" content="LegalOPC 是由 LegalVC 孵化的开放研究与实践项目，研究 AI 时代法律工作的组织创新。">
+<meta name="description" content="LegalOPC 是由 LegalVC 孵化的开放研究与实践项目，探索 AI 时代法律工作的组织方式与服务交付。">
+<link rel="canonical" href="https://legalopc.org/index.zh-Hans.html">
 <style>
-:root{--ink:#18212f;--muted:#5b6574;--line:#dfe5ec;--accent:#176b60;--paper:#fff;--bg:#f3f6f8}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
-main{max-width:960px;margin:36px auto;padding:0 18px}.hero,.section{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px;margin-bottom:16px}
-.kicker{font-size:12px;letter-spacing:.08em;color:var(--accent);font-weight:700}
-h1{font-size:30px;line-height:1.2;margin:10px 0}h2{font-size:19px;margin:0 0 12px}
-p{margin:8px 0;color:var(--muted)}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-.card{border:1px solid var(--line);border-radius:10px;padding:16px;display:block}.card strong{display:block;color:var(--ink);margin-bottom:5px}
-footer{font-size:13px;color:var(--muted);padding:6px 2px 30px}
+:root{color-scheme:light;--ink:#17212b;--muted:#65717d;--line:#e7ebef;--accent:#285f55;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+main{width:min(760px,calc(100% - 40px));margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between;padding:30px 0;border-bottom:1px solid var(--line)}
+.brand{font-size:17px;font-weight:700;letter-spacing:-.03em}
+nav{display:flex;gap:18px;font-size:13px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+nav a{color:var(--muted)}
+.hero{padding:92px 0 70px}
+.eyebrow{color:var(--accent);font-size:12px;font-weight:650;letter-spacing:.08em}
+h1{font-size:clamp(34px,7vw,52px);letter-spacing:-.045em;line-height:1.2;margin:18px 0 20px}
+.lead{max-width:650px;color:#46525e;font-size:19px;line-height:1.65;margin:0}
+.sub{max-width:610px;color:var(--muted);margin:18px 0 0}
+.actions{display:flex;gap:22px;align-items:center;margin-top:30px;font-size:14px;font-weight:600}
+.primary{display:inline-block;background:var(--ink);color:#fff;padding:11px 17px;border-radius:5px}
+.primary:hover{background:#34414c;text-decoration:none}
+section.info{border-top:1px solid var(--line);padding:30px 0 36px}
+h2{font-size:13px;letter-spacing:.08em;color:var(--muted);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+h3{font-size:17px;margin:0 0 7px;letter-spacing:-.02em}
+.grid p{font-size:14px;color:var(--muted);margin:0}
+.note{font-size:13px;color:var(--muted);max-width:650px}
+footer{border-top:1px solid var(--line);padding:22px 0 34px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+@media(max-width:600px){header{padding:22px 0}.hero{padding:68px 0 56px}.grid{grid-template-columns:1fr;gap:20px}.lead{font-size:17px}footer{display:block}footer span{display:block;margin-top:5px}}
 </style>
 </head>
 <body>
 <main>
-<section class="hero">
-<div class="kicker">组织创新研究与实践项目 · LegalVC 孵化</div>
-<h1>LegalOPC</h1>
-<p><strong>Human-led. AI-enabled. Jurisdiction-aware.</strong></p>
-<p>研究 AI 时代法律工作的生产方式、人的专业判断、AI Agent 协作、组织设计、责任机制与可持续价值创造。</p>
-<p><a href="./index.html">English</a> · <a href="https://github.com/legalvc/legalopc">GitHub 仓库</a></p>
-</section>
-<section class="section">
-<h2>三条工作线</h2>
-<div class="grid">
-<a class="card" href="https://github.com/legalvc/legalopc/tree/main/research"><strong>Research｜研究</strong><span>概念框架、组织模型、研究问题、证据和跨区域比较。</span></a>
-<a class="card" href="https://github.com/legalvc/legalopc/tree/main/practice"><strong>Practice｜实践</strong><span>组织实验、运营模式、服务交付流程和案例，包括失败经验。</span></a>
-<a class="card" href="https://github.com/legalvc/legalopc/tree/main/whitepapers"><strong>White Papers｜白皮书与出版</strong><span>在研究和实践达到相应证据与审阅要求后形成正式出版物。</span></a>
+<header>
+  <div class="brand">LegalOPC</div>
+  <nav aria-label="语言"><a href="./index.html">English</a><a href="./index.zh-Hans.html" aria-current="page">简体中文</a></nav>
+</header>
+<div class="hero">
+  <div class="eyebrow">组织创新研究与实践项目 · LegalVC 孵化</div>
+  <h1>重新思考 AI 时代的法律工作。</h1>
+  <p class="lead">LegalOPC 探索专业人士与 AI Agent 如何协作，以及由此形成的新型法律组织与服务交付方式。</p>
+  <p class="sub">研究重点包括人的专业判断、责任机制、组织设计，以及不同司法辖区中的实践条件。</p>
+  <div class="actions"><a class="primary" href="https://github.com/legalvc/legalopc">进入项目仓库</a><a href="https://github.com/legalvc/legalopc/blob/main/CONTRIBUTING.zh-Hans.md">参与贡献 ↗</a></div>
 </div>
+<section class="info" aria-labelledby="focus">
+  <h2 id="focus">项目工作</h2>
+  <div class="grid">
+    <div><h3>研究 Research</h3><p>建立概念与研究框架，开展比较研究，形成基于证据的发现。</p></div>
+    <div><h3>实践 Practice</h3><p>研究真实工作流程、组织实验与法律服务交付模式。</p></div>
+    <div><h3>出版 Publications</h3><p>随着研究成熟，发布工作论文、案例、研究报告与白皮书。</p></div>
+  </div>
 </section>
-<section class="section">
-<h2>研究架构</h2>
-<div class="grid">
-<a class="card" href="https://github.com/legalvc/legalopc/blob/main/docs/global/en/README.md"><strong>Global Core｜全球核心</strong><span>跨司法辖区的共同概念和研究框架。</span></a>
-<a class="card" href="https://github.com/legalvc/legalopc/tree/main/jurisdictions"><strong>Jurisdiction Frameworks｜司法辖区</strong><span>地方性法律、专业监管、市场和实施条件。</span></a>
-<a class="card" href="https://github.com/legalvc/legalopc/tree/main/practice/shanghai-opc"><strong>上海 OPC 实践研究</strong><span>政策环境、真实组织模式、客户需求和经营结果。</span></a>
-</div>
+<section class="info">
+  <p class="note">LegalOPC 是目前由 LegalVC 孵化的开放研究与实践项目，并非律师事务所、法定公司形式或专业执业许可。项目关注法律服务的组织创新，同时尊重人的责任以及各司法辖区的法律与专业监管要求。</p>
 </section>
-<section class="section">
-<h2>项目治理</h2>
-<div class="grid">
-<a class="card" href="https://github.com/legalvc/legalopc/blob/main/governance/project-charter.zh-Hans.md"><strong>项目章程</strong><span>项目使命、孵化阶段、工作线、角色和出版条件。</span></a>
-<a class="card" href="https://github.com/legalvc/legalopc/blob/main/governance/evidence-policy.md"><strong>证据政策</strong><span>来源质量、独立性、可追溯性和因果判断。</span></a>
-<a class="card" href="https://github.com/legalvc/legalopc/blob/main/CONTRIBUTING.zh-Hans.md"><strong>贡献指南</strong><span>参与研究、实践记录、证据整理和出版成果。</span></a>
-</div>
-</section>
-<section class="section">
-<h2>现有中文工作稿</h2>
-<p>简体中文 v0.2.3 白皮书保留为历史工作材料，尚未成为正式 Global Core，也未经验证为未来全球核心的翻译版本。</p>
-<a href="./docs/zh-Hans/working-draft/white-paper-v0.2.3.html">查看白皮书工作稿 v0.2.3</a>
-</section>
-<footer>LegalOPC · 组织创新研究与实践项目 · LegalVC 孵化 · <a href="https://github.com/legalvc/legalopc">GitHub 仓库</a></footer>
+<footer><span>© LegalOPC · 组织创新研究与实践</span><span><a href="https://github.com/legalvc/legalopc">GitHub</a></span></footer>
 </main>
 </body>
 </html>
