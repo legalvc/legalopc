@@ -3,61 +3,69 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LegalOPC | Research & Practice</title>
-<meta name="description" content="An open research and practice initiative incubated by LegalVC, exploring AI-native legal work, human–agent organization, professional responsibility, and jurisdiction-aware service delivery.">
+<meta name="theme-color" content="#f7f7f4">
+<title>LegalOPC — Human-led. AI-enabled.</title>
+<meta name="description" content="LegalOPC is an open research and practice initiative exploring the future of legal work, organization, and professional responsibility in the AI era.">
+<link rel="canonical" href="https://legalopc.org/">
+<meta property="og:title" content="LegalOPC — Research & Practice">
+<meta property="og:description" content="Human-led. AI-enabled. Jurisdiction-aware.">
+<meta property="og:url" content="https://legalopc.org/">
 <style>
-:root{--ink:#18212f;--muted:#5b6574;--line:#dfe5ec;--accent:#176b60;--paper:#fff;--bg:#f3f6f8}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-main{max-width:960px;margin:36px auto;padding:0 18px}.hero,.section{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px;margin-bottom:16px}
-.kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
-h1{font-size:36px;line-height:1.15;margin:10px 0}h2{font-size:19px;margin:0 0 12px}
-p{margin:8px 0;color:var(--muted)}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-.card{border:1px solid var(--line);border-radius:10px;padding:16px}.card strong{display:block;color:var(--ink);margin-bottom:5px}
-.pill{display:inline-block;border:1px solid var(--line);border-radius:20px;padding:3px 10px;font-size:12px;color:var(--muted);margin-right:6px}
-footer{font-size:13px;color:var(--muted);padding:6px 2px 30px}
+:root{color-scheme:light;--ink:#171a19;--muted:#666d68;--line:#dfe3dd;--accent:#315e50;--paper:#f7f7f4;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}
+.wrap{width:min(100% - 48px,1040px);margin:auto}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font-size:17px;font-weight:700;letter-spacing:-.04em}.nav{display:flex;align-items:center;gap:25px;font-size:13px;color:var(--muted)}.lang{border:1px solid var(--line);border-radius:3px;padding:6px 10px;color:var(--ink)}
+.hero{padding:112px 0 104px;max-width:820px}.eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font-size:clamp(48px,8vw,82px);letter-spacing:-.075em;line-height:.98;margin:22px 0 24px;font-weight:600}
+.lead{font-size:clamp(19px,2.5vw,25px);line-height:1.45;letter-spacing:-.025em;max-width:700px;margin:0}
+.intro{color:var(--muted);max-width:640px;margin:22px 0 0;font-size:16px}
+.actions{display:flex;gap:20px;align-items:center;margin-top:34px;font-size:13px}.primary{background:var(--ink);color:#fff;padding:12px 17px;border-radius:3px}.primary:hover{background:var(--accent);color:#fff}.secondary{border-bottom:1px solid var(--ink);padding:8px 0}
+.rule{border-top:1px solid var(--line)}
+.section{padding:34px 0 58px}.section-head{display:flex;justify-content:space-between;gap:24px;align-items:baseline;margin-bottom:26px}.section-head h2{font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;margin:0}.section-head p{font-size:13px;color:var(--muted);margin:0}
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}.work article{border-top:2px solid var(--ink);padding-top:16px}.num{font-size:11px;color:var(--accent);letter-spacing:.1em}.work h3{font-size:21px;letter-spacing:-.04em;margin:12px 0 7px}.work p{font-size:14px;color:var(--muted);margin:0;max-width:270px}
+.principle{padding:30px 0 58px;display:grid;grid-template-columns:1fr 2fr;gap:36px}.principle h2{font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin:0}.principle p{font-size:17px;line-height:1.55;margin:0;max-width:650px}
+footer{border-top:1px solid var(--line);padding:22px 0 30px;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:12px}
+@media(max-width:650px){.wrap{width:min(100% - 36px,1040px)}header{height:64px}.nav{gap:13px}.nav .hide{display:none}.hero{padding:82px 0 76px}.work{grid-template-columns:1fr;gap:24px}.work p{max-width:440px}.section-head{display:block}.section-head p{margin-top:8px}.principle{grid-template-columns:1fr;gap:14px;padding-bottom:42px}footer{display:block}footer span{display:block;margin-top:5px}}
 </style>
 </head>
 <body>
+<div class="wrap">
+<header>
+<a class="brand" href="./">LegalOPC</a>
+<nav class="nav" aria-label="Main navigation">
+<a class="hide" href="#work">Work</a>
+<a class="hide" href="#approach">Approach</a>
+<a href="https://github.com/legalvc/legalopc">GitHub ↗</a>
+<a class="lang" href="./index.zh-Hans.html" lang="zh-Hans">中文</a>
+</nav>
+</header>
 <main>
-  <section class="hero">
-    <div class="kicker">Research &amp; Practice Initiative · Incubated by LegalVC</div>
-    <h1>LegalOPC</h1>
-    <p><strong>Human-led. AI-enabled. Jurisdiction-aware.</strong></p>
-    <p>LegalOPC studies how legal work and service delivery can be reorganized through AI while preserving professional judgment, human responsibility, and jurisdiction-specific safeguards.</p>
-    <p><span class="pill">English default</span><span class="pill">Incubation phase</span><span class="pill">Open research &amp; collaboration</span></p>
-    <p><a href="https://github.com/legalvc/legalopc/blob/main/README.md">Project overview</a> · <a href="https://github.com/legalvc/legalopc/blob/main/README.zh-Hans.md">简体中文</a></p>
-  </section>
-  <section class="section">
-    <h2>Three Workstreams</h2>
-    <div class="grid">
-      <a class="card" href="https://github.com/legalvc/legalopc/tree/main/research"><strong>Research</strong><span>Conceptual frameworks, organizational models, evidence, comparative research, and open questions.</span></a>
-      <a class="card" href="https://github.com/legalvc/legalopc/tree/main/practice"><strong>Practice</strong><span>Experiments, operating models, service-delivery workflows, and case studies—including negative findings.</span></a>
-      <a class="card" href="https://github.com/legalvc/legalopc/tree/main/whitepapers"><strong>White Papers &amp; Publications</strong><span>Formal synthesis of research and practice when evidence and review criteria are met.</span></a>
-    </div>
-  </section>
-  <section class="section">
-    <h2>Research Architecture</h2>
-    <div class="grid">
-      <a class="card" href="https://github.com/legalvc/legalopc/blob/main/docs/global/en/README.md"><strong>Global Core</strong><span>Shared concepts and cross-jurisdictional research framework.</span></a>
-      <a class="card" href="https://github.com/legalvc/legalopc/tree/main/jurisdictions"><strong>Jurisdiction Frameworks</strong><span>Local law, professional regulation, markets, and implementation conditions.</span></a>
-      <a class="card" href="https://github.com/legalvc/legalopc/tree/main/practice/shanghai-opc"><strong>Shanghai OPC Practice Track</strong><span>Researching policy context, real operating models, customer demand, and outcomes.</span></a>
-    </div>
-  </section>
-  <section class="section">
-    <h2>Project Governance</h2>
-    <div class="grid">
-      <a class="card" href="https://github.com/legalvc/legalopc/blob/main/governance/project-charter.md"><strong>Project Charter</strong><span>Mission, incubation status, workstreams, roles, and publication readiness.</span></a>
-      <a class="card" href="https://github.com/legalvc/legalopc/blob/main/governance/evidence-policy.md"><strong>Evidence Policy</strong><span>Source quality, independence, traceability, and causal claims.</span></a>
-      <a class="card" href="https://github.com/legalvc/legalopc/blob/main/CONTRIBUTING.md"><strong>Contribute</strong><span>Ways to contribute research, practice records, evidence, and publications.</span></a>
-    </div>
-  </section>
-  <section class="section">
-    <h2>Existing Chinese Working Draft</h2>
-    <p>The Simplified Chinese v0.2.3 draft is retained as historical working material. It is not the approved Global Core and has not been validated as a translation of the future Global Core.</p>
-    <a href="./docs/zh-Hans/working-draft/white-paper-v0.2.3.html">Open Chinese working draft v0.2.3</a>
-  </section>
-  <footer>LegalOPC · Research &amp; Practice Initiative · Incubated by LegalVC · <a href="https://github.com/legalvc/legalopc">GitHub repository</a></footer>
+<section class="hero">
+<div class="eyebrow">An open research &amp; practice initiative · Incubated by LegalVC</div>
+<h1>LegalOPC</h1>
+<p class="lead">Human-led. AI-enabled. Jurisdiction-aware.</p>
+<p class="intro">We explore how legal work can be reorganized in the AI era — bringing together professional judgment, AI-agent collaboration, responsible organization, and locally grounded practice.</p>
+<div class="actions">
+<a class="primary" href="https://github.com/legalvc/legalopc">Explore the project ↗</a>
+<a class="secondary" href="https://github.com/legalvc/legalopc/blob/main/CONTRIBUTING.md">Contribute</a>
+</div>
+</section>
+<section class="section rule" id="work">
+<div class="section-head"><h2>What we do</h2><p>One initiative. Three connected workstreams.</p></div>
+<div class="work">
+<article><span class="num">01 / RESEARCH</span><h3>Research</h3><p>Develop concepts, organizational models, comparative frameworks, and evidence about AI-native legal work.</p></article>
+<article><span class="num">02 / PRACTICE</span><h3>Practice</h3><p>Study real operating models, service delivery, human–agent collaboration, and outcomes across jurisdictions.</p></article>
+<article><span class="num">03 / PUBLICATIONS</span><h3>Publications</h3><p>Share working papers, case studies, research reports, and white papers as the evidence develops.</p></article>
+</div>
+</section>
+<section class="principle rule" id="approach">
+<h2>Our approach</h2>
+<p>A shared global research core, jurisdiction-specific frameworks, and local practice. We examine not only what AI makes possible, but also who is responsible, what professional standards require, and what the evidence shows.</p>
+</section>
 </main>
+<footer><span>© LegalOPC · Incubated by LegalVC</span><span><a href="https://github.com/legalvc/legalopc">Open project repository ↗</a></span></footer>
+</div>
 </body>
 </html>
